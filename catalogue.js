@@ -1,0 +1,260 @@
+window.PIECES=[
+ {
+  "id": "halo-3-legendary",
+  "art": "helm",
+  "name": "Halo 3 Legendary Edition",
+  "short": "Halo 3 Legendary",
+  "year": 2007,
+  "maker": "Microsoft",
+  "platform": "Xbox 360",
+  "family": "Xbox",
+  "cat": "Limited editions",
+  "story": "Microsoft released this top-tier edition of Bungie's Halo 3 in September 2007. It paired the game and extra discs with a scaled-down replica of Master Chief's helmet that also served as a stand.",
+  "why": "It put a display piece at the centre of the package for one of the biggest releases on the Xbox 360.",
+  "contents": [
+   "Halo 3 game disc",
+   "Scaled-down Master Chief helmet replica (not wearable)",
+   "Helmet stand",
+   "Two Essentials bonus discs",
+   "Storyboard booklet"
+  ],
+  "cond": "Very good. Helmet and stand intact, discs lightly marked, outer box has shelf wear.",
+  "days": "10 to 18 days",
+  "price": 307
+ },
+ {
+  "id": "ocarina-gold-cartridge",
+  "art": "cart",
+  "name": "The Legend of Zelda: Ocarina of Time Collector's Edition",
+  "short": "Ocarina gold cart",
+  "year": 1998,
+  "maker": "Nintendo",
+  "platform": "Nintendo 64",
+  "family": "Nintendo",
+  "cat": "Limited editions",
+  "story": "The first run of Ocarina of Time came on a gold cartridge in gold foil packaging. In North America it was offered to people who pre-ordered before the November 1998 release, and later copies used a grey cartridge.",
+  "why": "It marks the launch of Link's first adventure in 3D, one of the most influential games of its era.",
+  "contents": [
+   "Gold game cartridge",
+   "Gold foil box",
+   "Instruction booklet"
+  ],
+  "cond": "Good. Cartridge label clean, light scratches on the shell, cartridge only.",
+  "days": "10 to 18 days",
+  "price": 142
+ },
+ {
+  "id": "gbc-atomic-purple",
+  "art": "handheld",
+  "name": "Game Boy Color, Atomic Purple",
+  "short": "Atomic Purple GBC",
+  "year": 1998,
+  "maker": "Nintendo",
+  "platform": "Game Boy Color",
+  "family": "Nintendo",
+  "cat": "Collectibles",
+  "story": "Nintendo released the Game Boy Color in 1998 as the colour-screen successor to the Game Boy. Atomic Purple, a see-through purple shell, was one of the colours available at launch.",
+  "why": "The clear shell that shows the circuit board has become one of the most recognisable looks in handheld gaming.",
+  "contents": [
+   "Game Boy Color handheld",
+   "Two AA batteries"
+  ],
+  "cond": "Very good. Original shell and battery cover, fine scratches on the screen lens, tested and working.",
+  "days": "10 to 18 days",
+  "price": 175
+ },
+ {
+  "id": "dualsense-30th",
+  "art": "pad",
+  "name": "DualSense Wireless Controller 30th Anniversary Limited Edition",
+  "short": "30th DualSense",
+  "year": 2024,
+  "maker": "Sony Interactive Entertainment",
+  "platform": "PS5",
+  "family": "PlayStation",
+  "cat": "Controllers",
+  "story": "Sony released this controller in November 2024 to mark 30 years of PlayStation. It dresses the DualSense in the grey colour scheme of the original console.",
+  "why": "It links the current PlayStation controller to the machine that started the line in 1994.",
+  "contents": [
+   "DualSense wireless controller",
+   "User manual"
+  ],
+  "cond": "Like new. Opened and lightly used, with box and manual.",
+  "days": "10 to 18 days",
+  "price": 261
+ },
+ {
+  "id": "re4-chainsaw-controller",
+  "art": "chainsaw",
+  "name": "Resident Evil 4 Chainsaw Controller",
+  "short": "RE4 chainsaw pad",
+  "year": 2005,
+  "maker": "NubyTech",
+  "platform": "GameCube",
+  "family": "Nintendo",
+  "cat": "Controllers",
+  "story": "NubyTech and Capcom announced this chainsaw-shaped controller in late 2004, and it went on sale around the launch of Resident Evil 4 in 2005. It is modelled on the weapon carried by one of the game's enemies.",
+  "why": "It is one of the best-known examples of a controller designed around a single game.",
+  "contents": [
+   "Chainsaw-shaped controller",
+   "Display stand"
+  ],
+  "cond": "Good. Buttons and cord tested, some paint wear on the blade, stand included.",
+  "days": "10 to 18 days",
+  "price": 587
+ },
+ {
+  "id": "fallout-4-pip-boy",
+  "art": "wrist",
+  "name": "Fallout 4 Pip-Boy Edition",
+  "short": "Pip-Boy Edition",
+  "year": 2015,
+  "maker": "Bethesda Softworks",
+  "platform": "Xbox One",
+  "family": "Xbox",
+  "cat": "Limited editions",
+  "story": "Bethesda released this edition with Fallout 4 in November 2015. It includes a wearable version of the series' wrist computer, which holds a phone running the companion app.",
+  "why": "It turned a menu screen that players knew from the series into an object they could wear.",
+  "contents": [
+   "Fallout 4 game",
+   "Wearable Pip-Boy",
+   "RobCo stand",
+   "Capsule case",
+   "Metal game case",
+   "Pip-Boy pocket guide",
+   "Vault-Tec perk poster"
+  ],
+  "cond": "Very good. Pip-Boy unworn, capsule case scuffed, paper items flat.",
+  "days": "10 to 18 days",
+  "price": 368
+ },
+ {
+  "id": "skyrim-collectors",
+  "art": "statue",
+  "name": "The Elder Scrolls V: Skyrim Collector's Edition",
+  "short": "Skyrim Collector's",
+  "year": 2011,
+  "maker": "Bethesda Softworks",
+  "platform": "Xbox 360",
+  "family": "Xbox",
+  "cat": "Collectibles",
+  "story": "Bethesda announced this edition in August 2011 and released it with the game that November. Its main piece is a statue of Alduin, the dragon at the heart of the story, about 30 cm tall.",
+  "why": "It preserves the art and world-building behind one of the most widely played role-playing games of its generation.",
+  "contents": [
+   "Skyrim game",
+   "Alduin dragon statue",
+   "The Art of Skyrim book",
+   "Making-of DVD",
+   "Map of Skyrim"
+  ],
+  "cond": "Good. Statue complete with no breaks, book and map clean, outer box creased.",
+  "days": "10 to 18 days",
+  "price": 361
+ },
+ {
+  "id": "mgs-premium-package",
+  "art": "boxset",
+  "name": "Metal Gear Solid Premium Package (Japan)",
+  "short": "MGS Premium Package",
+  "year": 1998,
+  "maker": "Konami",
+  "platform": "PlayStation",
+  "family": "PlayStation",
+  "cat": "Box sets",
+  "story": "Konami released this boxed edition in Japan in September 1998 alongside the standard version of Metal Gear Solid. It gathered the game with clothing, dog tags, music and printed material.",
+  "why": "It documents the original Japanese launch of a game that shaped stealth action and cinematic storytelling.",
+  "contents": [
+   "Metal Gear Solid game discs",
+   "Suikoden II demo disc",
+   "T-shirt",
+   "FOXHOUND dog tags",
+   "Memory card stickers",
+   "Soundtrack CD",
+   "Booklet"
+  ],
+  "cond": "Good. Japanese import, discs tidy, shirt unworn, box corners worn.",
+  "days": "10 to 18 days",
+  "price": 638
+ },
+ {
+  "id": "gta-v-collectors",
+  "art": "bag",
+  "name": "Grand Theft Auto V Collector's Edition",
+  "short": "GTA V Collector's",
+  "year": 2013,
+  "maker": "Rockstar Games",
+  "platform": "PS3",
+  "family": "PlayStation",
+  "cat": "Box sets",
+  "story": "Rockstar announced this edition in May 2013 and released it with the game that September. Its extras follow the game's heist theme, including a security deposit bag with a key.",
+  "why": "It records the launch of one of the best-selling games ever made.",
+  "contents": [
+   "Grand Theft Auto V game",
+   "SteelBook case",
+   "Blueprint map of Los Santos and Blaine County",
+   "Security deposit bag with logo key",
+   "New Era 9Fifty cap"
+  ],
+  "cond": "Very good. Cap unworn, bag and key present, map folded as issued. Download codes assumed used.",
+  "days": "10 to 18 days",
+  "price": 261
+ },
+ {
+  "id": "cyberpunk-steelbook",
+  "art": "steel",
+  "name": "Cyberpunk 2077 SteelBook case",
+  "short": "Cyberpunk SteelBook",
+  "year": 2020,
+  "maker": "CD Projekt Red",
+  "platform": "PS4",
+  "family": "PlayStation",
+  "cat": "Cases",
+  "story": "Best Buy in the United States gave away this metal game case with copies of Cyberpunk 2077 when it launched in December 2020. It was a retailer bonus, separate from the standard packaging.",
+  "why": "It is a physical record of a launch that was among the most anticipated and most debated of its time.",
+  "contents": [
+   "SteelBook metal case"
+  ],
+  "cond": "Very good. Case only, no game, a few light surface marks.",
+  "days": "10 to 18 days",
+  "price": 74
+ },
+ {
+  "id": "nike-pg2-playstation",
+  "art": "shoe",
+  "name": "Nike PG 2 PlayStation",
+  "short": "PG 2 PlayStation",
+  "year": 2018,
+  "maker": "Nike",
+  "platform": "PlayStation",
+  "family": "PlayStation",
+  "cat": "Apparel",
+  "story": "Nike, Sony and basketball player Paul George made this shoe together and released it in February 2018. The design draws on the DualShock 4 controller, and the logos on the tongues light up blue.",
+  "why": "It shows PlayStation's identity moving from the console into sportswear.",
+  "contents": [
+   "Pair of PG 2 basketball shoes",
+   "Light-up tongue logos"
+  ],
+  "cond": "Good. US size 10, worn a few times, soles clean, light function not guaranteed.",
+  "days": "10 to 18 days",
+  "price": 393
+ },
+ {
+  "id": "uniqlo-ut-nintendo-2017",
+  "art": "tee",
+  "name": "Uniqlo UT Grand Prix 2017 Nintendo T-shirt",
+  "short": "Nintendo UT tee",
+  "year": 2017,
+  "maker": "Uniqlo",
+  "platform": "Nintendo",
+  "family": "Nintendo",
+  "cat": "Apparel",
+  "story": "Uniqlo invited people to design T-shirts around Nintendo games for its 2017 UT Grand Prix. Winning designs, judged with help from Shigeru Miyamoto, went on sale in May 2017.",
+  "why": "It is a snapshot of how players saw Nintendo's characters, made into clothing with the company's backing.",
+  "contents": [
+   "T-shirt"
+  ],
+  "cond": "Very good. Adult medium, washed a few times, print sharp with no cracking.",
+  "days": "10 to 18 days",
+  "price": 59
+ }
+];
